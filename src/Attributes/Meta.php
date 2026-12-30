@@ -15,7 +15,7 @@ class Meta
     ];
 
     public const InputContent = [
-        'text', 'number', 'email', 'password', 'encrypt', 'checkbox', 'switch', 'money',
+        'text', 'number', 'email', 'password', 'encrypt', 'checkbox', 'switch', 'money', 'color',
     ];
 
     public const Types = [

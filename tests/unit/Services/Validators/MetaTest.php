@@ -110,7 +110,7 @@ class MetaTest extends TestCase
     {
         return [
             ['text'], ['number'], ['email'], ['password'],
-            ['encrypt'], ['checkbox'], ['switch'], ['money'],
+            ['encrypt'], ['checkbox'], ['switch'], ['money'], ['color'],
         ];
     }
 
